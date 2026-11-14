@@ -130,8 +130,8 @@ const needs = ['needPhoto', 'needBulletin', 'needAverage', 'needPhone']
             <strong class="numeric">{{ money(edition.fee) }}</strong><br>
             <span class="muted">{{ $t('registrations.feeNotice') }}</span>
           </p>
-          <p>
-            <strong class="numeric">{{ edition.rules?.gradeThreshold }}/20</strong><br>
+          <p v-if="edition.rules?.gradeThreshold">
+            <strong class="numeric">{{ edition.rules.gradeThreshold }}/20</strong><br>
             <span class="muted">{{ $t('editions.threshold') }}</span>
           </p>
           <NuxtLink :to="localePath(`/editions/${edition.slug}`)" class="btn btn--ghost btn--sm">

@@ -118,7 +118,13 @@ async function main() {
       },
       fee: 1000,
       ageCategories: ['universite'],
-      rules: { gradeThreshold: 12, requiresOriginalBulletin: true },
+      /*
+       * Plus de seuil bloquant sur la moyenne pour cette edition : la note
+       * reste collectee (toujours utile au staff) mais n'est plus un critere
+       * d'eligibilite ni annoncee comme condition. `0` desactive le
+       * signalement `grade_below_threshold` dans `checkEligibility`.
+       */
+      rules: { gradeThreshold: 0, requiresOriginalBulletin: true },
       venue: {
         name: 'Stade du Ville Djibouti',
         address: 'Avenue Nasser',

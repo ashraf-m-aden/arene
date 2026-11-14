@@ -117,8 +117,8 @@ useSeoPage({
 
           <h2>{{ $t('editions.tabs.rules') }}</h2>
           <ul class="facts">
-            <li>
-              <strong class="numeric">{{ edition.rules?.gradeThreshold }}/20</strong>
+            <li v-if="edition.rules?.gradeThreshold">
+              <strong class="numeric">{{ edition.rules.gradeThreshold }}/20</strong>
               <span>{{ $t('editions.threshold') }}</span>
             </li>
             <li>

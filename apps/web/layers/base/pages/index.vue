@@ -398,9 +398,9 @@ useSeoPage({
               <dt>{{ $t('editions.fee') }}</dt>
               <dd class="numeric">{{ money(edition.fee) }}</dd>
             </div>
-            <div>
+            <div v-if="edition.rules?.gradeThreshold">
               <dt>{{ $t('editions.threshold') }}</dt>
-              <dd class="numeric">{{ edition.rules?.gradeThreshold }}/20</dd>
+              <dd class="numeric">{{ edition.rules.gradeThreshold }}/20</dd>
             </div>
           </dl>
 

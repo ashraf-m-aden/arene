@@ -131,7 +131,10 @@ Toutes les routes sont préfixées par `/api/v1`. Extrait :
   référentiel n'ouvre plus de candidature. L'axe `ageCategory` subsiste dans le modèle — quotas,
   créneaux et classements s'y déclinent — pour qu'un second public se rouvre sans toucher aux
   services.
-- **Seuil scolaire** : moyenne d'au moins 12/20 (`rules.gradeThreshold`, par édition).
+- **Seuil scolaire** : moyenne minimale optionnelle, par édition (`rules.gradeThreshold`). À `0`,
+  aucun signalement n'est levé sur la moyenne — c'est le cas de la première édition, où la
+  moyenne reste demandée à titre informatif mais n'est plus un critère d'éligibilité ni une
+  condition annoncée.
 - **Pièces en photo ou en scan** : bulletin et photo d'identité sont déposés en ligne, jamais
   attendus en version papier au dépôt du dossier.
 - **Aucun refus automatique** : un dossier hors critères part au staff avec ses signalements
